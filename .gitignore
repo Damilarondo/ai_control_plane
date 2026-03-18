@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Database
+*.db
+*.db-journal
+*.db-wal
+
+# ML model artifacts (regenerated via train_rca_model.py)
+models/*.pkl
+models/*.pkl.sha256
+
+# Training dataset (regenerated via generate_dataset.py)
+*.csv
+
+# Environment
+.env
+.env.*
+
+# Runtime / logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gemini / Agent metadata
+.agent/
+_agent/
+.gemini/
