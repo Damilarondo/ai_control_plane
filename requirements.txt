@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+langchain-community
+langchain-core
+langgraph
+langchain-cohere
+oci
+pandas
+scikit-learn
+PyJWT
+bcrypt
+slowapi
+langchain-oci
